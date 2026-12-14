@@ -16,6 +16,11 @@ export const metadata: Metadata = {
   title: "Bendungan Kateng | Wisata Desa Kateng, Lombok Tengah",
   description:
     "Pembelian tiket masuk Bendungan Kateng di Desa Kateng, Lombok Tengah. Mendukung kategori Tamu Lokal & Pengunjung Umum dengan pembayaran Tunai.",
+  icons: {
+    icon: "/brand/bendungan-kateng-logo.svg",
+    shortcut: "/brand/bendungan-kateng-logo.svg",
+    apple: "/brand/bendungan-kateng-logo.svg",
+  },
 };
 
 export const viewport: Viewport = {
